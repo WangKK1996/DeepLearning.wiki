@@ -28,6 +28,16 @@ e.g.
 ## 3、np.dot()
 和直观感受不一样，np.dot实际上对于矩阵做的是矩阵乘法（而不是点乘）
 
+## 4、np.sum()
+主要是其中的一些系数：
+* axis = 0,1,……表示是把哪个维度的数字加起来。
+
+比如一个（3,4）的矩阵，axis = 0，表示把所有行加起来，最后得到的是(4,)维度。
+
+* keepdims = True
+
+可以看到上面那个(4,)维度挺奇怪的，所以用keepdims保证最后得到的是（4,1）维度
+
 # 一些小tips
 ## 1、计算正确率：
 Plot the decision boundary for logistic regression
