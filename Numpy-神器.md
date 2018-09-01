@@ -44,5 +44,6 @@ linalg 是 linear + algbra 线性代数的意思，这个模块下都是线性�
 `numpy.linalg.norm(x, ord=None, axis=None, keepdims=False)`
 
 ![参数含义](https://pic2.zhimg.com/v2-7ec3ec96e9b3d71e479bb3f5ab3cee25_r.jpg)
+具体可参考：[numpy中的范数计算方法](https://zhuanlan.zhihu.com/p/33217726)
 
 
