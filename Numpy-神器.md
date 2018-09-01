@@ -38,4 +38,11 @@ e.g.
 
 可以看到上面那个(4,)维度挺奇怪的，所以用keepdims保证最后得到的是（4,1）维度
 
+## 5、np.linalg.norm
+linalg 是 linear + algbra 线性代数的意思，这个模块下都是线性代数相关方法。norm是求范数的工具。
+
+`numpy.linalg.norm(x, ord=None, axis=None, keepdims=False)`
+
+![参数含义](https://pic2.zhimg.com/v2-7ec3ec96e9b3d71e479bb3f5ab3cee25_r.jpg)
+
 
