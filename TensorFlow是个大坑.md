@@ -8,5 +8,13 @@
 * `W1 = tf.get_variable("W1", shape = [25, 12288], initializer = tf.contrib.layers.xavier_initializer(seed = 1))`
  * 主要是initializer这个地方。初始化为0可以用：`initializer = tf.zeros_initializer()` 
 ## 3、tf.constant()
+## 4、计算logits回归的cost
+As seen before, it is very easy to compute the cost using:
+```python
+tf.reduce_mean(tf.nn.softmax_cross_entropy_with_logits(logits = ..., labels = ...))
+```
+**Question**: Implement the cost function below. 
+- It is important to know that the "`logits`" and "`labels`" inputs of `tf.nn.softmax_cross_entropy_with_logits` are expected to be of shape (number of examples, num_classes). We have thus transposed Z3 and Y for you.
+- Besides, `tf.reduce_mean` basically does the summation over the examples.
 
 
