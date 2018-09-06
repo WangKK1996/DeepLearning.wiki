@@ -17,4 +17,12 @@ tf.reduce_mean(tf.nn.softmax_cross_entropy_with_logits(logits = ..., labels = ..
 - It is important to know that the "`logits`" and "`labels`" inputs of `tf.nn.softmax_cross_entropy_with_logits` are expected to be of shape (number of examples, num_classes). We have thus transposed Z3 and Y for you.
 - Besides, `tf.reduce_mean` basically does the summation over the examples.
 
+## 5.用adam算法
+```python
+optimizer = tf.train.AdamOptimizer(learning_rate = learning_rate).minimize(cost)
+cost = tf.reduce_mean(tf.nn.softmax_cross_entropy_with_logits(logits = ..., labels = ...))
+with tf.Session() as sess:
+    (一堆初始化，略)
+    _ , minibatch_cost = sess.run([optimizer, cost], feed_dict={X: minibatch_X, Y:minibatch_Y})
+```
 
